@@ -1,0 +1,7 @@
+{
+  "name": "BizDev Hub - 公司開發管理系統",
+  "description": "專業的公司開發進度管理平台，整合開發儀表板、詳細公司資訊及即時 104 職缺偵測。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
